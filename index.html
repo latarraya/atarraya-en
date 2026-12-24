@@ -66,6 +66,7 @@ h2{font:650 clamp(1.9rem,3.2vw,2.9rem)/1.02 var(--titulo);font-stretch:112%;lett
 .videos{display:grid;grid-template-columns:1fr 1fr;gap:2.25rem 1.25rem;margin-bottom:1.75rem}
 .video p{font-size:1.05rem;line-height:1.4}
 .video iframe{background:var(--rio);display:block;width:100%;aspect-ratio:16/9;border:0}
+.video:first-child:nth-last-child(odd){grid-column:1/-1}
 .video h3{font:560 1.2rem/1.25 var(--titulo);margin:.7rem 0 .2rem}
 .video a{text-decoration:none}
 .video a:hover{text-decoration:underline;text-decoration-color:var(--plomo);text-decoration-thickness:4px}
@@ -101,7 +102,7 @@ footer small{display:block;margin-top:4rem;font-size:1rem}
     <a href="#arte" hidden>Art</a>
     <a href="#trayectoria">Experience</a>
     <a href="#contacto">Contact</a>
-    <a href="https://danielatarraya.github.io/atarraya/" lang="es" hreflang="es">Español</a>
+    <a href="https://latarraya.github.io/" lang="es" hreflang="es">Español</a>
   </nav>
   <div class="nombre">
     <h1>Atarraya</h1>
@@ -171,16 +172,16 @@ footer small{display:block;margin-top:4rem;font-size:1rem}
           <p>Trailer. Filmmaker.</p>
         </div>
         <div class="video">
-          <iframe src="https://player.vimeo.com/video/214206024?dnt=1" title="Ser de piedra" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-          <h3><a href="https://vimeo.com/214206024">Ser de piedra</a></h3>
-        </div>
-        <div class="video">
           <iframe src="https://player.vimeo.com/video/672423329?dnt=1" title="Reel Espeletia 2023" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
           <h3><a href="https://vimeo.com/672423329">Reel Espeletia 2023</a></h3>
           <p>Selected work by Círculo Espeletia.</p>
         </div>
       </div>
       <ul>
+        <li class="obra"><a href="https://www.retinalatina.org/peliculas/don-custodio-sebastian-jimenez/">
+          <h3>Don Custodio: Soberanía y Memoria</h3>
+          <p class="medio"><span>Retina Latina</span><span>2025</span></p>
+          <p class="nota">Short documentary directed by Sebastián Jiménez Cano. Producer.</p></a></li>
         <li class="obra"><a href="https://web.comisiondelaverdad.co/caminar-practica-cultural/index.html">
           <h3>Walking: a cultural practice of resistance</h3>
           <p class="medio"><span>Truth Commission and ACDI/VOCA</span><span>2020</span></p>
