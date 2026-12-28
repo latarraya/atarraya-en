@@ -99,6 +99,18 @@ h2{font:400 clamp(1.9rem,3.1vw,2.8rem)/1.08 var(--titulo)}
 .historia h3{font:400 clamp(1.35rem,2.3vw,2.1rem)/1.16 var(--titulo);text-wrap:balance}
 .historia:hover h3{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.14em}
 
+/* Fotos */
+img{display:block;max-width:100%;height:auto}
+figure{margin:0}
+figcaption{font-size:1.05rem;line-height:1.3;margin-top:.6rem}
+.lado figure{margin-top:1.75rem;max-width:19em}
+.cuerpo.con-foto{margin-left:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1.75rem clamp(2rem,5vw,5rem);align-items:start}
+.historia.con-imagen{position:relative;overflow:hidden;justify-content:flex-end;gap:.75rem;color:#f3f7f3;min-height:20rem}
+.historia.con-imagen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 50%}
+.historia.con-imagen::after{content:"";position:absolute;inset:0;background:linear-gradient(75deg,#08312ff2 18%,#08312f00 72%)}
+.historia.con-imagen h3,.historia.con-imagen p{position:relative;z-index:1;max-width:66%}
+.franja img{width:100%;height:clamp(16rem,46vw,40rem);object-fit:cover}
+
 /* Contacto */
 footer{background:var(--rio);color:var(--hilo);padding:clamp(4rem,8vw,7rem) clamp(1.25rem,4vw,4rem) 2.5rem}
 footer h2{max-width:15em;margin-bottom:2rem;font-size:clamp(2rem,4.6vw,4rem)}
@@ -109,6 +121,7 @@ footer small{display:block;margin-top:4rem;font-size:1rem}
 @media(max-width:760px){
   .intro{grid-template-columns:minmax(0,1fr)}
   .cuerpo{margin-left:0}
+  .cuerpo.con-foto{grid-template-columns:minmax(0,1fr)}
   .obra a,.fila{grid-template-columns:minmax(0,1fr)}
   h1{font-size:16vw}
   .obra .medio{grid-column:1;grid-row:auto}
@@ -140,7 +153,10 @@ footer small{display:block;margin-top:4rem;font-size:1rem}
 
 <main>
   <section class="intro" aria-label="Introduction">
-    <p class="def">An atarraya is a round fishing net, thrown by hand, that opens over the water.<br><br>The original works are in Spanish.</p>
+    <div class="lado">
+      <p class="def">An atarraya is a round fishing net, thrown by hand, that opens over the water.<br><br>The original works are in Spanish.</p>
+      <figure><img src="fotos/daniel.webp" alt="Daniel Guerra Roncancio holding a camera in a mountain garden" width="900" height="1348" loading="lazy"></figure>
+    </div>
     <p class="grande">Writer, journalist, researcher and audiovisual producer from Bogotá. Shares knowledge about environmental and social issues in Colombia. Co-founder of Círculo Espeletia, now Liquen Visual, a production house for environmental and social documentaries.</p>
   </section>
 
@@ -156,7 +172,8 @@ footer small{display:block;margin-top:4rem;font-size:1rem}
         <h3>Acroporas: the front line of corals that is disappearing in the Colombian Caribbean</h3>
         <p>Mongabay Latam, 2026</p>
       </a>
-      <a class="historia" href="https://es.mongabay.com/2026/02/colombia-secretos-swaka-centro-pensamiento-arhuaco-sierra-nevada-santa-marta/">
+      <a class="historia con-imagen" href="https://es.mongabay.com/2026/02/colombia-secretos-swaka-centro-pensamiento-arhuaco-sierra-nevada-santa-marta/">
+        <img src="fotos/swaka.webp" alt="Arhuaco man carrying firewood among rocks and trees" width="1500" height="693" loading="lazy">
         <h3>The secrets of Swaka, an Arhuaco center of thought in the Sierra Nevada de Santa Marta</h3>
         <p>Mongabay Latam, 2026</p>
       </a>
@@ -170,7 +187,8 @@ footer small{display:block;margin-top:4rem;font-size:1rem}
 
   <details class="area" id="periodismo">
     <summary><h2>Journalism</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5l8 8 8-8"/></svg></summary>
-    <div class="cuerpo">
+    <div class="cuerpo con-foto">
+      <figure><img src="fotos/campesinos.webp" alt="Farmers riding a motorbike-powered rail cart among crops" width="1100" height="644" loading="lazy"><figcaption>Photo: Álvaro Avendaño</figcaption></figure>
     <ul>
       <!-- Para agregar un trabajo, copia un bloque <li class="obra"> completo -->
       <li class="obra"><a href="https://es.mongabay.com/2026/06/acroporas-primera-linea-corales-desapareciendo-caribe-colombiano/">
@@ -248,7 +266,8 @@ footer small{display:block;margin-top:4rem;font-size:1rem}
 
   <details class="area" id="escritura">
     <summary><h2>Writing</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5l8 8 8-8"/></svg></summary>
-    <div class="cuerpo">
+    <div class="cuerpo con-foto">
+      <figure><img src="fotos/arbol.webp" alt="Cecropia tree against a cloudy sky" width="900" height="1353" loading="lazy"></figure>
     <ul>
       <li class="obra"><a href="https://flordeave.com.ar/daniel-guerra-roncacio/">
         <h3>Un güero se cuela por el techo metálico</h3>
@@ -285,7 +304,8 @@ footer small{display:block;margin-top:4rem;font-size:1rem}
   </details>
   <details class="area" id="trayectoria">
     <summary><h2>Experience</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5l8 8 8-8"/></svg></summary>
-    <div class="cuerpo">
+    <div class="cuerpo con-foto">
+      <figure><img src="fotos/ganaderia.webp" alt="Two people on horseback herd cattle along a tree-lined path" width="1100" height="619" loading="lazy"><figcaption>Cattle ranching has begun to combine with agroforestry.</figcaption></figure>
     <ul>
       <li class="obra"><div class="fila">
         <h3>Creative producer and co-founder</h3>
@@ -313,7 +333,8 @@ footer small{display:block;margin-top:4rem;font-size:1rem}
 
   <details class="area" id="reconocimientos">
     <summary><h2>Awards</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5l8 8 8-8"/></svg></summary>
-    <div class="cuerpo">
+    <div class="cuerpo con-foto">
+      <figure><img src="fotos/panoramica.webp" alt="Forested mountains with a valley in the distance" width="1100" height="508" loading="lazy"><figcaption>View from the Ciudad Perdida ecotourism project.</figcaption></figure>
     <ul>
       <li class="obra"><div class="fila">
         <h3>Honorable mention, 5th Mercosur Science Journalism Award</h3>
@@ -330,7 +351,8 @@ footer small{display:block;margin-top:4rem;font-size:1rem}
 
   <details class="area" id="formacion">
     <summary><h2>Education and languages</h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5l8 8 8-8"/></svg></summary>
-    <div class="cuerpo">
+    <div class="cuerpo con-foto">
+      <figure><img src="fotos/sintropia.webp" alt="Mixed planting of plantain, papaya and tall grasses" width="1100" height="619" loading="lazy"><figcaption>Syntropic farming speeds up the recovery of degraded soils.</figcaption></figure>
     <ul>
       <li class="obra"><div class="fila">
         <h3>Volunteer at the Palmarí Nature Reserve</h3>
@@ -348,6 +370,7 @@ footer small{display:block;margin-top:4rem;font-size:1rem}
     </ul>
     </div>
   </details>
+  <div class="franja"><img src="fotos/rio.webp" alt="Aerial view of a river between fields" width="2200" height="1042" loading="lazy"></div>
 </main>
 
 <footer id="contacto">
